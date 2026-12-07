@@ -2,6 +2,8 @@
 
 Claude Code用の自律ワークフロー・オーケストレータースキルです。「検討 → 計画 → 実装 → 独立レビュー → セキュリティチェック → マージ判定」の一連の流れを、ユーザーへの確認なしに最後まで自動進行させ、全ゲートに合格した場合のみ main へ自動マージします。
 
+このスキルは [claude-skills](https://github.com/rapyutapazoo-design/claude-skills) の `auto-flow/` にも同じ内容を置いています。更新は `claude-skills` で行い、`SKILL.md` と `hooks/` をこのリポジトリへ反映してください。
+
 ## 概要
 
 `auto-flow` は以下のパイプラインを完全自律で実行するオーケストレータースキルです。
