@@ -46,7 +46,7 @@ Claude Code用の自律ワークフロー・オーケストレータースキル
 
 ```bash
 mkdir -p ~/.claude/skills/auto-flow
-cp -R SKILL.md hooks ~/.claude/skills/auto-flow/
+cp -R SKILL.md hooks LICENSE NOTICE ~/.claude/skills/auto-flow/
 ```
 
 さらに、起動認可の発行フックを `~/.claude/settings.json` の `hooks` に登録します（既存の `hooks` がある場合は各配列に追加してください）。
@@ -229,6 +229,11 @@ python3 -m unittest discover -s hooks/tests -v
 - **v3** — 独立レビューと自動修正、マージ判定ゲート（G1〜G8）による main への自動マージ、Git ガード、成果物の保存と再開、短縮ルート、リトライ時のモデル昇格を追加（起動は `/auto-flow` のみ）
 - **v2** — フェーズ別の動的モデル選択（検討 Opus⇄Fable 5、計画 Sonnet⇄Opus）と `--economy` / `--fable` オーバーライドを導入
 - **v1** — 初回公開
+
+## ライセンス
+
+[Apache License 2.0](./LICENSE) です。利用・改変・再配布・有償利用ができます。再配布や公開をする場合は、`LICENSE` を添付し、[`NOTICE`](./NOTICE) の表示（名義とリポジトリURL）を残してください。
+
 
 ---
 
